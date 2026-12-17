@@ -12,7 +12,7 @@ A grid-based particle simulation where each cell is either empty or sand. On eac
 2. If blocked, it slides diagonally (randomised left/right)
 3. It comes to rest on the floor or other sand
 
-The engine only processes the active region of the grid, so it sleeps when nothing is moving.
+The engine only processes the region of the grid that holds sand, so it does almost no work when the board is empty.
 
 ## Stack
 
